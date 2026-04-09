@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/green-earth-waste-segregation/static/css/main.ac870b2a.css",
+    "main.js": "/green-earth-waste-segregation/static/js/main.c7e2efe5.js",
+    "index.html": "/green-earth-waste-segregation/index.html",
+    "main.ac870b2a.css.map": "/green-earth-waste-segregation/static/css/main.ac870b2a.css.map",
+    "main.c7e2efe5.js.map": "/green-earth-waste-segregation/static/js/main.c7e2efe5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ac870b2a.css",
+    "static/js/main.c7e2efe5.js"
+  ]
+}
